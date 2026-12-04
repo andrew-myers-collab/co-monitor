@@ -5,6 +5,8 @@
 
 # co-monitor
 
+[![ci](https://github.com/andrew-myers-collab/co-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/co-monitor/actions/workflows/ci.yml)
+
 A low-cost, loud carbon monoxide (CO) monitor reference design: alarm logic, CircuitPython firmware,
 and build, placement, and test documents.
 
